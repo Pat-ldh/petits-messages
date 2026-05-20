@@ -78,35 +78,33 @@
 
 ## Traceability
 
-*Filled during roadmap creation.*
-
-| REQ-ID | Phase |
-|--------|-------|
-| CARD-01 | — |
-| CARD-02 | — |
-| CARD-03 | — |
-| CARD-04 | — |
-| SHARE-01 | — |
-| SHARE-02 | — |
-| SHARE-03 | — |
-| SHARE-04 | — |
-| SHARE-05 | — |
-| ANIM-01 | — |
-| ANIM-02 | — |
-| ANIM-03 | — |
-| ANIM-04 | — |
-| ANIM-05 | — |
-| ANIM-06 | — |
-| ANIM-07 | — |
-| OG-01 | — |
-| OG-02 | — |
-| OG-03 | — |
-| OG-04 | — |
-| INFRA-01 | — |
-| INFRA-02 | — |
-| INFRA-03 | — |
-| INFRA-04 | — |
-| INFRA-05 | — |
+| REQ-ID | Phase | Status |
+|--------|-------|--------|
+| CARD-01 | Phase 1 | Pending |
+| CARD-02 | Phase 1 | Pending |
+| CARD-03 | Phase 1 | Pending |
+| CARD-04 | Phase 1 | Pending |
+| SHARE-01 | Phase 1 | Pending |
+| SHARE-02 | Phase 1 | Pending |
+| SHARE-03 | Phase 1 | Pending |
+| SHARE-04 | Phase 1 | Pending |
+| SHARE-05 | Phase 1 | Pending |
+| INFRA-01 | Phase 1 | Pending |
+| INFRA-05 | Phase 1 | Pending |
+| ANIM-01 | Phase 2 | Pending |
+| ANIM-02 | Phase 2 | Pending |
+| ANIM-03 | Phase 2 | Pending |
+| ANIM-04 | Phase 2 | Pending |
+| ANIM-05 | Phase 2 | Pending |
+| ANIM-06 | Phase 2 | Pending |
+| ANIM-07 | Phase 2 | Pending |
+| OG-01 | Phase 3 | Pending |
+| OG-02 | Phase 3 | Pending |
+| OG-03 | Phase 3 | Pending |
+| OG-04 | Phase 3 | Pending |
+| INFRA-02 | Phase 4 | Pending |
+| INFRA-03 | Phase 4 | Pending |
+| INFRA-04 | Phase 4 | Pending |
 
 ---
 
