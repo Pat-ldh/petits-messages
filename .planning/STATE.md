@@ -1,3 +1,18 @@
+---
+gsd_state_version: 1.0
+milestone: v1.0
+milestone_name: milestone
+current_phase: 1
+status: Not started
+last_updated: "2026-05-20T07:39:07.562Z"
+progress:
+  total_phases: 4
+  completed_phases: 0
+  total_plans: 0
+  completed_plans: 0
+  percent: 0
+---
+
 # Project State
 
 **Project:** Petits Messages
@@ -28,17 +43,20 @@ Migrate prototype to Next.js App Router, wire up card picker, editor, URL compre
 ## Accumulated Context
 
 ### Decisions Made
+
 - Zero backend: all card data lives in the URL (deflate-raw + base64url)
 - Next.js App Router + TypeScript (routing, OG meta, Vercel deploy)
 - Migrate prototype CSS and logic rather than rewrite — design is already advanced
 - Fonts self-hosted via `next/font` to eliminate Google Fonts runtime requests and CLS
 
 ### Key Constraints
+
 - Share URL must be ≤ 300 chars for a 300-char message (SHARE-05)
 - All animations must respect `prefers-reduced-motion` (ANIM-06)
 - Vercel free tier — stateless, edge-friendly, zero backend
 
 ### Blockers
+
 None.
 
 ---

@@ -30,8 +30,13 @@
 3. User can copy the card link with one tap and receive a "Copié !" confirmation; the generated URL is 300 characters or fewer for a 300-character message.
 4. On mobile, user can share the link directly via the native share sheet (covering WhatsApp, iMessage, SMS); on desktop, a dedicated WhatsApp button is available.
 5. The app runs on Next.js App Router with TypeScript, Manrope and Caveat fonts self-hosted, and zero Google Fonts runtime requests.
-**Plans:** TBD
+**Plans:** 3 plans
 **UI hint**: yes
+
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold: Node upgrade, Next.js 16 bootstrap, fflate, fonts, CSS tokens, URL codec
+- [ ] 01-02-PLAN.md — Compose flow: CardTypePicker, CardEditor, CardPreview, /edit page with live preview
+- [ ] 01-03-PLAN.md — Sharing + receive: SharePanel, Toast, /card decode route — full round-trip
 
 ### Phase 2: Animated Card Viewing
 **Goal:** A recipient who opens a card link sees a polished envelope-open animation and contextual particle effects that match the card type.
@@ -75,7 +80,7 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Card Creation & Sharing | 0/? | Not started | - |
+| 1. Card Creation & Sharing | 0/3 | Not started | - |
 | 2. Animated Card Viewing | 0/? | Not started | - |
 | 3. Social Previews | 0/? | Not started | - |
 | 4. Deploy, Polish & Launch | 0/? | Not started | - |
